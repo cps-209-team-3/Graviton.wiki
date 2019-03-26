@@ -13,7 +13,7 @@ Maps will also be randomly/procedurally generated at the start of each match.
 Cheat mode spawns an optionally invincible airplane piloted by none other than the Red Baron, Dr. Schaub, himself. The controller (can you really call it a player at this point) can create destabilized gravity wells wherever they click on the map and can take control of any other object on the map, allowing them to remotely operate ships, move energy orbs, and more.
 ### Application Specs
 The game will operate on Windows 10 using WPF and possibly Xamarin (if we get to a mobile application). The title screen will allow a player to enter a username and any cheatcodes that he might have access to along with the standard ‘help’, ‘about’, and ‘highscores’ buttons.
-Sketch
+## Sketch
 
 ## Features
 ### C-Level
