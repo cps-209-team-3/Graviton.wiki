@@ -14,7 +14,7 @@ Cheat mode spawns an optionally invincible airplane piloted by none other than t
 ### Application Specs
 The game will operate on Windows 10 using WPF and possibly Xamarin (if we get to a mobile application). The title screen will allow a player to enter a username and any cheatcodes that he might have access to along with the standard ‘help’, ‘about’, and ‘highscores’ buttons.
 ## Sketch
-![Project Sketch](/proposal.png) 
+![Project Sketch](https://github.com/cps-209-team-3/Graviton/blob/master/proposal.png) 
 ## Features
 ### C-Level
 * Help Screen
