@@ -16,21 +16,21 @@ The game will operate on Windows 10 using WPF and possibly Xamarin (if we get to
 ## Sketch
 ![Project Sketch](https://github.com/cps-209-team-3/Graviton/blob/master/proposal.png) 
 ## Features
-### C-Level
+### B-Level
 * Help Screen
 * Title Screen
 * About Screen
 * Cheat Mode
 * Scoring
-* Difficulty Levels
 * Game Logic
 * Sound Effects
 * Save and Load Game State
 * Basic Game Play
-### B-Level
 * Real-time action
 ### A-Level
+* AI Ships
+* Power Ups
 * Networked Multiplayer
+* Difficulty Levels
 * Multiple Levels (procedurally generated)
-* Bonus
 * Easter Eggs
