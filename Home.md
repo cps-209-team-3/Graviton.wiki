@@ -5,7 +5,7 @@
 ### Design
 
 * [Design](Design)
-* [Game Specification](Game Specification)
+* [Game Specification](Game-Specification)
 * [Road Map]("")
 
 ### Logs
