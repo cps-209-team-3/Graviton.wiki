@@ -4,8 +4,8 @@
 
 ### Design
 
-* [Design]
-* [Game Specification]("https://github.com/cps-209-team-3/Graviton/wiki/Game-Specification")
+* [Design](Design)
+* [Game Specification](Game Specification)
 * [Road Map]("")
 
 ### Logs
