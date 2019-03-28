@@ -6,7 +6,6 @@
 
 * [Design](Design)
 * [Game Specification](Game-Specification)
-* [Serialization Design](Serialization-Design)
 * [Road Map](Road-Map)
 
 ### Logs
