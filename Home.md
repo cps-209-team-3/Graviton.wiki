@@ -1,6 +1,6 @@
 ### Game
 
-* [Project Proposal]("https://github.com/cps-209-team-3/Graviton/wiki/Project-Proposal")
+* [Project Proposal](Project-Proposal)
 
 ### Design
 
