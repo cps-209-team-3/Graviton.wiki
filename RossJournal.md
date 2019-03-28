@@ -5,3 +5,5 @@ Date | Description | Time Spent
 3/22 | Worked on the proposal. |  2:00
 3/26 | Worked on the proposal, GitHub setup, and model class structure. | 1:50
 3/28 | Worked on a class diagram, the skeleton for the model, and the wiki pages. | 1:45
+3/28 | Worked with the group on Project Design. | 2:00
+3/28 | Worked on a class diagram and Project Design | 1:30
