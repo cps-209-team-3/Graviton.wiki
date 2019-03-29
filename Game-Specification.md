@@ -28,3 +28,5 @@ Points are obtained by depositing orbs, neutralizing wells, and destroying AI sh
 * 10 points - depositing an orb
 * 100 points - neutralizing a gravity well
 * 200 points - destroying an enemy ship
+## Technical Description
+Graviton will be available for Windows machines.
