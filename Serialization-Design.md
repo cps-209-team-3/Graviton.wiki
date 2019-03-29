@@ -3,6 +3,7 @@ Game objects will be serialized as JSON.
 A saved game file will be in the following format
 ```JSON
 {
+     "ticks":209,
      "dimensions":{
            "width":2000,
            "length":3000
