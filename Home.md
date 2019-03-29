@@ -10,7 +10,7 @@
 
 ### Logs
 
-* [Peter Labadorf --- add link]()
+* [Peter Labadorf](LabadorfJournal)
 * [Ethan Lane](LaneJournal)
 * [Erick Ross](RossJournal)
 * [Brandt Visser](VisserJournal)
