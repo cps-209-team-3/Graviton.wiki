@@ -1,4 +1,4 @@
-## Visser Time Log (Graviton)
+## Labadorf Time Log (Graviton)
 Task Name | Description | Start | End | Time Spent
 --------- | ----------- | ----- | --- | ----------
 Serialization| Wrote specification| 02:55 | 03:20 | 0:25
