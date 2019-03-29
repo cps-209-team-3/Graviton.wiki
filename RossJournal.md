@@ -7,3 +7,4 @@ Date | Description | Time Spent
 3/28 | Worked on a class diagram, the skeleton for the model, and the wiki pages. | 1:45
 3/28 | Worked with the group on Project Design. | 2:00
 3/28 | Worked on a class diagram and Project Design | 1:30
+3/29 | Worked on class structure | 0:45
