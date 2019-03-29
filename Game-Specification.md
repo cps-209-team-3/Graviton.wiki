@@ -1,10 +1,10 @@
 # Graviton Game Specification
 Specifications for Graviton game
 ## Characters and Objects (incomplete)
-The player
-AI ships
-Gravity wells
-Energy Orbs
+The player           
+AI ships           
+Gravity wells           
+Energy Orbs         
 Powerups
 ## Story (to do)
 ## Gameplay
