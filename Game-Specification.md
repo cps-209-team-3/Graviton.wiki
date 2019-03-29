@@ -1,25 +1,26 @@
 # Graviton Game Specification
 Specifications for Graviton game
 ## Characters and Objects (incomplete)
-The player           
-AI ships           
-Gravity wells           
-Energy Orbs         
-Powerups
+* The player - the player pilots a spaceship with gravity-link propulsion drives. It can carry up to 5 energy orbs and one of each powerup.
+* AI ships - the AI ships are visually distinct from the player's ship. There will be 7 present in each game. Like the player, they can carry 5 energy orbs and can use powerups (random chance when passing over a gravity well).
+* Gravity wells - spawn randomly at intervals and have a timer that counts down to destabilization
+* Black Holes - occur when a gravity well destabilizes. Deadly to the player and AI; destroy nearby energy orbs and disappear after a while.
+* Energy Orbs - six colors (red, orange, yellow, green, blue, purple). spawn randomly at more frequent intervals than gravity wells
+* Powerups - 3 varieties (neutralize, destabilize, ghost). Mechanics explained in Powerup Effects section.
 ## Story (to do)
 ## Gameplay
-In Graviton, you pilot a spaceship in a field of gravity wells. The objective is to prevent gravity wells from destabilizing into dangerous black holes.  In order to calm the gravity wells, you must pick up energy orbs by flying over them and place them into the wells.  Depositing enough orbs into a gravity well will neutralize it.  Wells destabilize into black holes after a certain amount of time; the time can be reset by depositing an energy orb.  Getting too close to a black hole will result in player death, ending the game.  The goal is to survive until time runs out and to accumulate the highest score possible by neutralizing gravity wells.
+In Graviton, you pilot a spaceship in a field of gravity wells. The objective is to prevent gravity wells from destabilizing into dangerous black holes. In order to calm the gravity wells, you must pick up energy orbs by flying over them and place them into the wells. Depositing enough orbs into a gravity well will neutralize it.  Wells destabilize into black holes after a certain amount of time; the time can be reset by depositing an energy orb.  Getting too close to a black hole will result in player death, ending the game. Black holes disappear after a while and periodically send out shockwaves that destroy nearby energy orbs. The goal is to survive until time runs out and to accumulate the highest score possible by neutralizing gravity wells.
 ## Energy Orbs and Gravity Well Neutralization
 Energy orbs will spawn in six colors (red, orange, yellow, green, blue, and purple). Moving your ship over one will pick it up; currently carried orbs and their colors are displayed at the top of the screen. Moving over a gravity well will attempt to deposit your orbs. Gravity wells will request orbs in a specific order of color (same as listed above); the well will be the same color as its requested orb. Moving over a well will deposit orbs until the well requests a color you are not currently carrying.  For instance, if your ship is carrying a red, an orange, and a yellow orb, and you run over a well currently requesting red, all 3 orbs will be deposited and the well will change to green.  If you are carrying a red, orange, and green, only the red and the orange will be deposited, and the well will become yellow. After depositing one orb of each color, the well will be neutralized and will disappear.
 ## Powerup Effects
 Powerups will spawn randomly from neutralized gravity wells.
-* Neutralize - instantly neutralizes a gravity well. Rewards no points and spawns no powerups.
+* Neutralize - instantly destroys a nearby black hole.
 * Destabilize - instantly destabilizes a well, moving the player to a safe distance. AI ships caught in the resulting black hole will reward points.
 * Ghost - Locks AI ships from depositing orbs in a particular gravity well.
 ## Heads Up Display
-The HUD will be at the top of the screen. It will display the colors of currently carried orbs, any powerups the player is currently carrying, game timer, and current score.
+The HUD will be at the top and bottom of the screen. It will display the colors of currently carried orbs and any powerups the player is currently carrying at the bottom; the game timer and current score will be displayed at the top.
 ## Game Controls
-The player can move up, down, left, or right.  Gravity wells will have a certain amount of pull that increases player velocity when moving toward them and decreases velocity when moving away. The player can also consume energy orbs for a short boost in speed, and a few powerups will be available, each with its own keypress.
+The player can move up, down, left, or right.  Gravity wells will have a certain amount of pull that increases player velocity when moving toward them and decreases velocity when moving away. The player can also consume 3 energy orbs (chosen randomly) for a short boost in speed, and a few powerups will be available, each with its own keypress.
 * Up - pressing W key
 * Down - pressing S key
 * Left - pressing A key
@@ -35,5 +36,6 @@ Points are obtained by depositing orbs, neutralizing wells, and destroying AI sh
 * 10 points - depositing an orb
 * 100 points - neutralizing a gravity well
 * 200 points - destroying an enemy ship
+## Title Screen
 ## Technical Description
 Graviton will be available for Windows machines.
