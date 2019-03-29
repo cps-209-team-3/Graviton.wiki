@@ -16,6 +16,8 @@ Powerups will spawn randomly from neutralized gravity wells.
 * Neutralize - instantly neutralizes a gravity well. Rewards no points and spawns no powerups.
 * Destabilize - instantly destabilizes a well, moving the player to a safe distance. AI ships caught in the resulting black hole will reward points.
 * Ghost - Locks AI ships from depositing orbs in a particular gravity well.
+## Heads Up Display
+The HUD will be at the top of the screen. It will display the colors of currently carried orbs, any powerups the player is currently carrying, game timer, and current score.
 ## Game Controls
 The player can move up, down, left, or right.  Gravity wells will have a certain amount of pull that increases player velocity when moving toward them and decreases velocity when moving away. The player can also consume energy orbs for a short boost in speed, and a few powerups will be available, each with its own keypress.
 * Up - pressing W key
