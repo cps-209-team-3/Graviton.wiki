@@ -9,3 +9,22 @@ Powerups
 ## Story (to do)
 ## Gameplay
 In Graviton, you pilot a spaceship in a field of gravity wells. The objective is to prevent gravity wells from destabilizing into dangerous black holes.  In order to calm the gravity wells, you must pick up energy orbs by flying over them and place them into the wells.  Depositing enough orbs into a gravity well will neutralize it.  Wells destabilize into black holes after a certain amount of time; the time can be reset by depositing an energy orb.  Getting too close to a black hole will result in player death.  The goal is to survive until time runs out and to accumulate the highest score possible by neutralizing gravity wells.
+## Energy Orbs and Gravity Well Neutralization
+Energy orbs will spawn in six colors (red, orange, yellow, green, blue, and purple). Moving your ship over one will pick it up; currently carried orbs and their colors are displayed at the top of the screen. Moving over a gravity well will attempt to deposit your orbs. Gravity wells will request orbs in a specific order of color (same as listed above); the well will be the same color as its requested orb. Moving over a well will deposit orbs until the well requests a color you are not currently carrying.  For instance, if your ship is carrying a red, an orange, and a yellow orb, and you run over a well currently requesting red, all 3 orbs will be deposited and the well will change to green.  If you are carrying a red, orange, and green, only the red and the orange will be deposited, and the well will become yellow. After depositing one orb of each color, the well will be neutralized and will disappear.
+## Game Controls
+The player can move up, down, left, or right.  Gravity wells will have a certain amount of pull that increases player velocity when moving toward them and decreases velocity when moving away. The player can also consume energy orbs for a short boost in speed, and a few powerups will be available, each with its own keypress.
+* Up - pressing W key
+* Down - pressing S key
+* Left - pressing A key
+* Right - pressing D key
+* Boost - pressing Space key
+* Neutralize powerup - pressing Q key
+* Destabilize powerup - pressing F key
+* Ghost powerup - pressing E key
+## AI Behavior
+AI ships will seek the nearest energy orbs until they have collected 3, at which point they will attempt to deposit them at the nearest gravity well.  If their inventory falls below 3 orbs, they will pick up more; and if the well rejects all 3 orbs, the AI will try another well.
+## Scoring
+Points are obtained by depositing orbs, neutralizing wells, and destroying AI ships by using the Destabilize powerup on a well.
+* 10 points - depositing an orb
+* 100 points - neutralizing a gravity well
+* 200 points - destroying an enemy ship
