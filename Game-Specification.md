@@ -3,8 +3,8 @@ Specifications for Graviton game
 ## Characters and Objects (incomplete)
 * The player - the player pilots a spaceship with gravity-link propulsion drives. It can carry up to 5 energy orbs and one of each powerup.
 * AI ships - the AI ships are visually distinct from the player's ship. There will be 7 present in each game. Like the player, they can carry 5 energy orbs and can use powerups (random chance when passing over a gravity well).
-* Gravity wells - spawn randomly at intervals and have a timer that counts down to destabilization
-* Black Holes - occur when a gravity well destabilizes. Deadly to the player and AI; destroy nearby energy orbs and disappear after a while.
+* Gravity wells - spawn randomly at intervals and have a timer that counts down to destabilization. Have gravitational attraction that will affect player and AI ships.
+* Black Holes - occur when a gravity well destabilizes. Deadly to the player and AI; destroy nearby energy orbs and disappear after a while. Have stronger gravitational attraction than wells.
 * Energy Orbs - six colors (red, orange, yellow, green, blue, purple). spawn randomly at more frequent intervals than gravity wells
 * Powerups - 3 varieties (neutralize, destabilize, ghost). Mechanics explained in Powerup Effects section.
 ## Story (to do)
@@ -37,5 +37,18 @@ Points are obtained by depositing orbs, neutralizing wells, and destroying AI sh
 * 100 points - neutralizing a gravity well
 * 200 points - destroying an enemy ship
 ## Title Screen
+Player will enter a username; contains start game and load game buttons, as well as navigation options to the About, Help, and High Scores screens. Also contains cheat mode button.
+## Game Screen
+Where the gameplay happens.
+## Pause Screen
+Reached by pressing Escape key while on the Game screen. Contains save, resume, and exit to menu options. 
+## About Screen
+Contains information on the programming team. Will also show the story. Includes a return to menu button.
+## Help Screen
+Contains details on game mechanics and controls. Includes a return to menu button.
+## High Scores Screen
+Displays high scores in order. Includes a return to menu button.
+## Cheat Mode
+When in cheat mode, the player's model will change, the player will be unaffected by the gravitational pull of wells and black holes, and black holes will not be able to kill the player.
 ## Technical Description
 Graviton will be available for Windows machines.
