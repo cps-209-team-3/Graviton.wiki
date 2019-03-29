@@ -12,9 +12,9 @@ A saved game file will be in the following format
          "ycoord":2345.6,
          "points":3141,
          "orbs":[
-             "red",
-             "blue",
-             "green"
+             3,
+             1,
+             4
           ],
           "powerups":[
              "ghosting"
@@ -32,7 +32,7 @@ A saved game file will be in the following format
           {  
              "xcoord":135.7,
              "ycoord":246.8,
-             "color":"red"
+             "color":3
            }
       ]
 }
