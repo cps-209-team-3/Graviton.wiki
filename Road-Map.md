@@ -1,7 +1,7 @@
 # ALPHA
 Date Due: 4/08
 Feature Name | Type | Developer 
---------- | ----------- | ----------
+------------ | ---- | ---------
 Title Screen | Required | Visser 
 Game Screen | Required | Visser 
 Spawning (orbs/wells) | Required | 
