@@ -24,7 +24,7 @@ A saved game file will be in the following format
           {   
              "xcoord":135.7,
              "ycoord":246.8,
-             "currentcolor":"red",
+             "currentcolor":3,
              "timetilldestabilization":12.6
           }  
       ],     
