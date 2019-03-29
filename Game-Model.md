@@ -1,2 +1,2 @@
 TODO
-![Project Sketch](https://github.com/cps-209-team-3/Graviton/blob/master/proposal.png) 
+![Class Diagram](https://github.com/cps-209-team-3/Graviton/blob/master/GravitonDiagram.cd) 
