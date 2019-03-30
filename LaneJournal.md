@@ -3,4 +3,5 @@ Task Name | Description | Start | End | Time Spent
 --------- | ----------- | ----- | --- | ----------
 Design Meeting | game specification, some work delegation | 15:00 | 17:00 | 2 hr
 Game Specification | worked on specification | 20:00 | 20:30 | 30 min
-Meeting | worked on road map, specification | 17:00 | 18:00 | 1 hr
+Meeting | worked on road map, specification | 17:00 | 18:45 | 1 hr 45 min
+Meeting | finished up road map | 15:00 |  | 
