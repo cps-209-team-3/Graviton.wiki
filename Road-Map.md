@@ -21,27 +21,28 @@ Load | Required | Labadorf
 Date Due: 4/15
 Feature Name | Type | Developer 
 ------------ | ---- | ---------
-Well Destabilization | Required | 
-Cheat Mode | Required | 
-Difficulty Levels | Required | 
+Well Destabilization | Required | Lane
+Cheat Mode | Required | Lane
+Difficulty Levels | Required | Ross
 Gravity Physics | Required | Ross
-HUD | Required | 
-Sound Effects | Required | 
-Help screen | Required | 
-About Screen | Required | 
-Basic AI | Not Required | 
+Camera | Required | Labadorf
+HUD | Required | Labadorf
+Sound Effects | Required | Visser
+Help screen | Required | Visser
+About Screen | Required | Visser
+Basic AI | Not Required | Ross
 
 
 # RELEASE CANDIDATE
 Date Due: 4/22
 Feature Name | Type | Developer 
 ------------ | ---- | ---------
-Powerups | Not Required | 
+Powerups | Not Required | Lane
 Easter Eggs | Not Required | 
-Animation | Not Required | 
-Improved AI | Not Required | 
+Animation | Not Required | Visser
+Improved AI | Not Required | Ross
 Multiple Rounds | Not Required | 
-Save/Load Multiple Games | Not Required | 
+Save/Load Multiple Games | Not Required | Labadorf
 ## Key Responsibilities
 * Labadorf - Serialization
 * Lane - Gameplay
