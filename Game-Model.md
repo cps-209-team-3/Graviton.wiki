@@ -4,7 +4,6 @@ TODO
 # Game 
 A Game instance holds all the information for the game. It updates when prompted by the View. It also loads and saves the game state.
 ### Variables
-* ViewCamera: A Camera object that holds the information how the GameObjects should be rendered.
 * IsCheat: A bool whether cheat mode is on.
 * User: The Ship that the user controls.
 * Orbs: A list of Orbs in the game.
@@ -19,7 +18,7 @@ A Game instance holds all the information for the game. It updates when prompted
 * KeyReleased(): Contains the logic for a key release (i.e. update horizontalInput or update verticalInput).
 * Load(): Loads a game.
 * Save(): Saves a game.
-* Timer_Tick(): This is called every frame. It will call UpdateUser() and UpdateWells(). It will (occasionally) call SpawnOrb() or SpawnWell(). Finally, it will update the ViewCamera and will raise a GameUpdatedEvent.
+* Timer_Tick(): This is called every frame. It will call UpdateUser() and UpdateWells(). It will (occasionally) call SpawnOrb() or SpawnWell(). Finally, it will raise a GameUpdatedEvent.
 * UpdateUser(): This will move the user according to gravity and the WASD input. It will also update the user if he is over a well or an orb.
 * UpdateWells(): Updates the strength/state of all wells.
 * SpawnOrb(): Spawns an orb.
