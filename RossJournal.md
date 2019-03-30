@@ -8,3 +8,5 @@ Date | Description | Time Spent
 3/28 | Worked with the group on Project Design. | 2:00
 3/28 | Worked on a class diagram and Project Design | 1:30
 3/29 | Worked on class structure | 0:45
+3/29 | Worked on the Project Design with the group | 1:50
+3/29 | Worked on the Wiki | 0:30
