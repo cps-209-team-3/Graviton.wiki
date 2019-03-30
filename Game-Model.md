@@ -25,7 +25,7 @@ A Game instance holds all the information for the game. It updates when prompted
 * SpawnWell(): Spawns a well.
 
 # GameObject
-Represents an object in the game (i.e. Ship, Orb, or Well).
+This is an abstract class that represents an object in the game (i.e. Ship, Orb, or Well).
 ### Variables
 * Type: A string representing which type of GameObject it is.
 * Xcoor: The x-coordinate of the GameObject.
@@ -51,7 +51,7 @@ This represents an energy orb object in the game.
 * Color: An int representing which color the orb is.
 
 # Well
-This represents a gravity well in the game.
+This is an abstract class that represents a gravity well in the game.
 ### Variables
 * Strength: How strong the gravity is from the well.
 # StableWell
