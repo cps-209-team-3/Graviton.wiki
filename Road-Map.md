@@ -1,15 +1,16 @@
 # ALPHA
 Date Due: 4/08           
+
 Feature Name | Type | Developer 
 ------------ | ---- | ---------
 Title Screen | Required | Visser 
 Game Screen | Required | Visser 
-Spawning (orbs/wells) | Required | 
-Basic movement | Required | 
-Pick up orbs | Required | 
-Gravity Well interaction | Required | 
-Pause Screen | Required | 
-Game Timer | Required | 
+Spawning (orbs/wells) | Required | -
+Basic movement | Required | -
+Pick up orbs | Required | -
+Gravity Well interaction | Required | -
+Pause Screen | Required | -
+Game Timer | Required | -
 High Scores + Page | Required | Visser 
 Save/Load | Required | Labadorf 
 
