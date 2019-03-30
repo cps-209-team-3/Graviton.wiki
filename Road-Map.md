@@ -36,14 +36,17 @@ Basic AI | Not Required | Ross
 
 # RELEASE CANDIDATE
 Date Due: 4/22
+
 Feature Name | Type | Developer 
 ------------ | ---- | ---------
 Powerups | Not Required | Lane
-Easter Eggs | Not Required | 
+Easter Eggs | Not Required | Visser
 Animation | Not Required | Visser
 Improved AI | Not Required | Ross
-Multiple Rounds | Not Required | 
+Multiple Rounds | Not Required | Lane
 Save/Load Multiple Games | Not Required | Labadorf
+
+
 ## Key Responsibilities
 * Labadorf - Serialization
 * Lane - Gameplay
