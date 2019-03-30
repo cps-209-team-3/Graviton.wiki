@@ -5,12 +5,12 @@ Feature Name | Type | Developer
 ------------ | ---- | ---------
 Title Screen | Required | Visser 
 Game Screen | Required | Visser 
-Spawning (orbs/wells) | Required | -
-Basic movement | Required | -
-Pick up orbs | Required | -
-Gravity Well interaction | Required | -
-Pause Screen | Required | -
-Game Timer | Required | -
+Spawning (orbs/wells) | Required | Lane
+Basic movement | Required | Ross
+Pick up orbs | Required | Lane
+Gravity Well interaction | Required | Ross
+Pause Screen | Required | Lane
+Game Timer | Required | Ross
 High Scores + Page | Required | Visser 
 Save/Load | Required | Labadorf 
 
