@@ -17,6 +17,12 @@ Save/Load | Required | Labadorf
 # BETA
 Date Due: 4/15
 Gravity mechanics, cheat mode, gravity well destabilization, basic AI mechanics, difficulty levels, help and about screens, HUD, sound effects
+Feature Name | Type | Developer 
+------------ | ---- | ---------
+Well Destabilization | Required | 
+Cheat Mode | Required |
+Difficulty Levels | Required | 
+
 # RELEASE CANDIDATE
 Date Due: 4/22
 Powerups, easter eggs, improved AI, animation, multiple rounds, save/load multiple games
