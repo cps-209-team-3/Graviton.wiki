@@ -51,4 +51,4 @@ Save/Load Multiple Games | Not Required | Labadorf
 * Labadorf - Serialization
 * Lane - Gameplay
 * Ross - Gameplay
-* Visser - Auxiliary Screens
+* Visser - Auxiliary Screens/View
