@@ -1,4 +1,5 @@
 ## Visser Time Log (Graviton)
 Task Name | Description | Start | End | Time Spent
 --------- | ----------- | ----- | --- | ----------
-Design Meet | Division of labor, tasks for design phase | 03:05 | 04:55 | 1:50
+Design Meet | Division of labor, tasks for design phase | 3:05 | 4:55 | 1:50
+Design Meet | working out design | 5:00 | 6:50 | 1:50
