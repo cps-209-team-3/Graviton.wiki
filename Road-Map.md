@@ -22,14 +22,16 @@ Date Due: 4/15
 Feature Name | Type | Developer 
 ------------ | ---- | ---------
 Well Destabilization | Required | 
-Cheat Mode | Required |
+Cheat Mode | Required | 
 Difficulty Levels | Required | 
-Gravity Physics | Required | 
-HUD | Required |
-Sound Effects | Required |
-Help screen | Required |
-About Screen | Required |
-Basic AI | Not Required |
+Gravity Physics | Required | Ross
+HUD | Required | 
+Sound Effects | Required | 
+Help screen | Required | 
+About Screen | Required | 
+Basic AI | Not Required | 
+
+
 # RELEASE CANDIDATE
 Date Due: 4/22
 Feature Name | Type | Developer 
