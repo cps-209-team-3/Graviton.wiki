@@ -19,7 +19,6 @@ Load | Required | Labadorf
 
 # BETA
 Date Due: 4/15
-, help and about screens, HUD, sound effects
 Feature Name | Type | Developer 
 ------------ | ---- | ---------
 Well Destabilization | Required | 
@@ -33,7 +32,6 @@ About Screen | Required |
 Basic AI | Not Required |
 # RELEASE CANDIDATE
 Date Due: 4/22
-Powerups, easter eggs, improved AI, animation, multiple rounds, save/load multiple games
 Feature Name | Type | Developer 
 ------------ | ---- | ---------
 Powerups | Not Required | 
