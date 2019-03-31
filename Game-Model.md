@@ -26,7 +26,7 @@ A Game instance holds all the information for the game. It updates when prompted
 * UpdatePlayerPosition(): This will move the user according to gravity and the WASD input
 * UpdateWells(): Updates the strength/state of all stable wells.
 * SpawnOrb(): Spawns an orb.
-* SpawnWell(): Spawns a well.
+* SpawnWell(): Spawns a stable well.
 
 # GameObject
 This is an abstract class that represents an object in the game (i.e. Ship, Orb, or Well).
@@ -46,7 +46,7 @@ This class holds the information for the ship that the user manipulates.
 * Speed: The speed of the ship.
 ### Methods
 * DepositOrbs(): The ship deposits orbs into a well.
-* WellOver(): Returns the Well that the Ship is over, or null if it is not over any.
+* StableWellOver(): Returns the Well that the Ship is over, or null if it is not over any.
 * OrbOver(): Returns the Orb that the Ship is over, or null if it is not over any.
 
 # Orb
