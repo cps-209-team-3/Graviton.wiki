@@ -10,3 +10,6 @@ Date | Description | Time Spent
 3/29 | Worked on class structure | 0:45
 3/29 | Worked on the Project Design with the group | 1:50
 3/29 | Worked on the Wiki | 0:50
+3/30 | Worked on unit tests | 0:30
+3/30 | Worked on the Road Map with the group | 1:00
+3/30 | Worked on basic implementation | 0:50
