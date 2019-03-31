@@ -13,3 +13,4 @@ Date | Description | Time Spent
 3/30 | Worked on unit tests | 0:30
 3/30 | Worked on the Road Map with the group | 1:00
 3/30 | Worked on basic implementation | 0:50
+3/31 | Worked on some more basic implementation | 1:10
