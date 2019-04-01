@@ -1,4 +1,4 @@
-TODO MOre stuff ------------- static ----ship
+
 ![Class Diagram](https://github.com/cps-209-team-3/Graviton/blob/master/classdiagram.PNG) 
 
 # Game 
