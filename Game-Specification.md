@@ -3,10 +3,15 @@ Specifications for Graviton game
 ## Characters and Objects
 * The player - the player pilots a spaceship equipped with gravity-link propulsion drives. It can carry up to 5 energy orbs and one of each powerup.            
 ![ship](https://github.com/cps-209-team-3/Graviton/blob/master/GravitonClient/Assets/Images/Ship1.png)
-* AI ships - the AI ships are visually distinct from the player's ship. There will be 7 present in each game. Like the player, they can carry 5 energy orbs and can use powerups (random chance when passing over a gravity well).
+* AI ships - the AI ships are visually distinct from the player's ship. There will be 7 present in each game. Like the player, they can carry 5 energy orbs and can use powerups (random chance when passing over a gravity well).          
+![ai ship](https://github.com/cps-209-team-3/Graviton/blob/master/GravitonClient/Assets/Images/AI.png)
 * Gravity wells - spawn randomly at intervals and have a timer that counts down to destabilization. Have gravitational attraction that will affect player and AI ships.           
 ![gravity well](https://github.com/cps-209-team-3/Graviton/blob/master/GravitonClient/Assets/Images/WellBasic1.png)
 ![well orange](https://github.com/cps-209-team-3/Graviton/blob/master/GravitonClient/Assets/Images/WellOrange.png)
+![well yellow](https://github.com/cps-209-team-3/Graviton/blob/master/GravitonClient/Assets/Images/WellYellow.png)
+![well green](https://github.com/cps-209-team-3/Graviton/blob/master/GravitonClient/Assets/Images/WellGreen.png)
+![well blue](https://github.com/cps-209-team-3/Graviton/blob/master/GravitonClient/Assets/Images/WellBlue.png)
+![well purple](https://github.com/cps-209-team-3/Graviton/blob/master/GravitonClient/Assets/Images/WellPurple.png)
 * Black Holes - occur when a gravity well destabilizes. Deadly to the player and AI; destroy nearby energy orbs and disappear after a while. Have stronger gravitational attraction than wells.           
 ![black hole](https://github.com/cps-209-team-3/Graviton/blob/master/GravitonClient/Assets/Images/destabilized1.png)
 * Energy Orbs - six colors (red, orange, yellow, green, blue, purple). spawn randomly at more frequent intervals than gravity wells
