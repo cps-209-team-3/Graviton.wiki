@@ -79,3 +79,5 @@ A saved game file will be in the format following the example file.
 * * xcoord is the current x coordinate of the well, and
 * * ycoord is the current y coordinate of the well.
 * * currentcolor is the color number of the orb that the well will currently accept.
+* * ticksleft is the number of ticks until the well destabilizes
+* *
