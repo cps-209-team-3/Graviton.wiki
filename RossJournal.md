@@ -18,4 +18,5 @@ Date | Description | Time Spent
 3/31 | Worked with GitHub and found the source of and fixed a bug. | 0:40
 4/1 | Worked with the group and tried to fix a bug introduced from git. | 1:00
 4/1 | Worked on gravity and powerups. | 0:45
+4/1 | Changed how gravity and speed works and moved some code to different classes. | 0:50
 
