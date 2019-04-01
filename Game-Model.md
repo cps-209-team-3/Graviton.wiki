@@ -39,14 +39,16 @@ This is an abstract class that represents an object in the game (i.e. Ship, Orb,
 * Deserialize(): Deserializes the object.
 
 # Ship
-This class holds the information for the ship that the user manipulates.
+This class holds the information for a ship in the game.
 ### Variables
 * Orbs: A list of orbs that the ship is carrying.
 * ParentGame: A reference to the Game object that the ship is in.
 * Speed: The speed of the ship.
 ### Methods
 * DepositOrbs(): The ship deposits orbs into a well.
-* StableWellOver(): Returns the Well that the Ship is over, or null if it is not over any.
+* SortOrbs(): This method sorts the orbs by color that the ship is carrying. 
+* StableWellOver(): Returns the StableWell that the Ship is over, or null if it is not over any.
+* IsOverUnstable(): Returns a bool whether the ship is on top of an UnstableWell.
 * OrbOver(): Returns the Orb that the Ship is over, or null if it is not over any.
 
 # Orb
@@ -58,11 +60,13 @@ This represents an energy orb object in the game.
 This is an abstract class that represents a gravity well in the game.
 ### Variables
 * Strength: How strong the gravity is from the well.
+
 # StableWell
 This represents a stable well in the game.
 ### Variables
 * Orbs: How many orbs the well contains.
 * TicksLeft: How many ticks remaining until destabilization.
+
 # UnstableWell
 This represents a well that has destabilized. 
 
