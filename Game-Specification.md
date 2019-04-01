@@ -1,14 +1,14 @@
 # Graviton Game Specification
 Specifications for Graviton game
-## Characters and Objects (incomplete)
+## Characters and Objects
 * The player - the player pilots a spaceship with gravity-link propulsion drives. It can carry up to 5 energy orbs and one of each powerup.            
 ![ship](https://github.com/cps-209-team-3/Graviton/blob/master/GravitonClient/Assets/Images/Ship.png)
 * AI ships - the AI ships are visually distinct from the player's ship. There will be 7 present in each game. Like the player, they can carry 5 energy orbs and can use powerups (random chance when passing over a gravity well).
 * Gravity wells - spawn randomly at intervals and have a timer that counts down to destabilization. Have gravitational attraction that will affect player and AI ships.
-* Black Holes - occur when a gravity well destabilizes. Deadly to the player and AI; destroy nearby energy orbs and disappear after a while. Have stronger gravitational attraction than wells.
+* Black Holes - occur when a gravity well destabilizes. Deadly to the player and AI; destroy nearby energy orbs and disappear after a while. Have stronger gravitational attraction than wells.           
+![black hole](https://github.com/cps-209-team-3/Graviton/blob/master/GravitonClient/Assets/Images/destabilized.png)
 * Energy Orbs - six colors (red, orange, yellow, green, blue, purple). spawn randomly at more frequent intervals than gravity wells
 * Powerups - 3 varieties (neutralize, destabilize, ghost). Mechanics explained in Powerup Effects section.
-## Story (to do)
 ## Gameplay
 In Graviton, you pilot a spaceship in a field of gravity wells. The objective is to prevent gravity wells from destabilizing into dangerous black holes. In order to calm the gravity wells, you must pick up energy orbs by flying over them and place them into the wells. Depositing enough orbs into a gravity well will neutralize it.  Wells destabilize into black holes after a certain amount of time; the time can be reset by depositing an energy orb.  Getting too close to a black hole will result in player death, ending the game. Black holes disappear after a while and periodically send out shockwaves that destroy nearby energy orbs. The goal is to survive until time runs out and to accumulate the highest score possible by neutralizing gravity wells.
 ## Energy Orbs and Gravity Well Neutralization
