@@ -20,7 +20,22 @@ A saved game file will be in the following format
           "powerups":[
              "ghosting"
           ]   
-      },        
+      },
+      "aiplayers":[
+           {
+                "xcoord":123.45,
+                "ycoord":2345.6,
+                "points":3141,
+                "orbs":[
+                     3,
+                     1,
+                     4
+                 ],
+                 "powerups":[
+                 "ghosting"
+                 ] 
+           }
+       ],
       "gravitywells":[
           {   
              "xcoord":135.7,
