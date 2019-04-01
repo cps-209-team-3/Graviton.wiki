@@ -9,4 +9,4 @@ Sound effects | Pulling and making sfx | 5:35 | 6:50 | 1:15
 High score tests | writing basic method tests | 8:40 | 9:20 | 0:40
 Image design | Creating assets | 9:25 | 10:30 | 1:05
 Image design | Creating assets | 10:55 | 12:10 | 1:05
-Image design | Creating assets and screen | 1:15 | 3:30 | 2:15
+Image design | Creating assets and screens | 1:15 | 3:30 | 2:15
