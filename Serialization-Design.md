@@ -32,18 +32,24 @@ A saved game file will be in the following format
                      4
                  ],
                  "powerups":[
-                 "ghosting"
+                     "ghosting"
                  ] 
            }
        ],
-      "gravitywells":[
+      "stablegravitywells":[
           {   
              "xcoord":135.7,
              "ycoord":246.8,
              "currentcolor":3,
-             "timetilldestabilization":12.6
+             "ticksleft":12.6
           }  
-      ],     
+      ],
+      "unstablegravitywells":[
+          {   
+             "xcoord":135.7,
+             "ycoord":246.8,
+          }  
+      ],      
       "orbs":[
           {  
              "xcoord":135.7,
