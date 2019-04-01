@@ -4,3 +4,9 @@ Task Name | Description | Start | End | Time Spent
 Design Meet | Division of labor, tasks for design phase | 3:05 | 4:55 | 1:50
 Design Meet | working out design | 5:00 | 6:50 | 1:50
 Design Meet | working out roadmap | 5:05 | 6:00 | 0:55
+High Score Design | working out model | 2:20 | 2:40 | 0:20
+Sound effects | Pulling and making sfx | 5:35 | 6:50 | 1:15
+High score tests | writing basic method tests | 8:40 | 9:20 | 0:40
+Image design | Creating assets | 9:25 | 10:30 | 1:05
+Image design | Creating assets | 10:55 | 12:10 | 1:05
+Image design | Creating assets and screen | 1:15 | 3:30 | 2:15
