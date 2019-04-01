@@ -16,5 +16,6 @@ Date | Description | Time Spent
 3/31 | Worked on some more basic implementation | 1:10
 3/31 | Worked on the class diagram, class structure, and Wiki | 1:20
 3/31 | Worked with GitHub and found the source of and fixed a bug. | 0:40
-4/1 | Worked with the group. Worked on trying to fix a bug introduced from git. Worked on gravity and powerups | 1:45
+4/1 | Worked with the group and tried to fix a bug introduced from git. | 1:00
+4/1 | Worked on gravity and powerups. | 0:45
 
