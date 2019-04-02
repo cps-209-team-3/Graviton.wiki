@@ -1,4 +1,7 @@
 ## Ross Time Log (Graviton)
+
+#### Total Time Spent: 23:25
+
 Date | Description | Time Spent
 --------- | ----------- | -----
 3/15 | Discussed possible projects. |  0:20
@@ -19,4 +22,5 @@ Date | Description | Time Spent
 4/1 | Worked with the group and tried to fix a bug introduced from git. | 1:00
 4/1 | Worked on gravity and powerups. | 0:45
 4/1 | Changed how gravity and speed works and moved some code to different classes. | 0:50
+4/2 | Changed the Well inheritance and implemented the Camera class | 2:30
 
