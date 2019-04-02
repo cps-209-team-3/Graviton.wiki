@@ -16,6 +16,7 @@ Specifications for Graviton game
 ![black hole](https://github.com/cps-209-team-3/Graviton/blob/master/GravitonClient/Assets/Images/destabilized1.png)
 * Energy Orbs - six colors (red, orange, yellow, green, blue, purple). spawn randomly at more frequent intervals than gravity wells
 * Powerups - 3 varieties (neutralize, destabilize, ghost). Mechanics explained in Powerup Effects section.
+## [Sound Effects](https://github.com/cps-209-team-3/Graviton/tree/master/GravitonClient/Assets/Sound/SFX)
 ## Story
 It is the year 2739. You are a spaceship pilot for remote research station Z-23 in the gravity fields beyond the solar system. You are enjoying a quiet, uneventful ride on routine inspection until a warning light flashes. A dangerous gravity storm has been detected, and it is moving closer to the station! All available ships are to head into the tempest and attempt to stop the distortions before they grow too big! The station is a bit low on personnel at the moment, and you are the only pilot in the immediate area. You pull your ship around and head to confront the storm!
 ## Gameplay
