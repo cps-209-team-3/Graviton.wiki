@@ -12,4 +12,4 @@ Image design | Creating assets | 10:55 | 12:10 | 1:05
 Image design | Creating assets and screens | 1:15 | 3:30 | 2:15
 Image design | Creating assets and screens | 2:00 | 3:00 | 1:00
 Image design | Creating assets | 5:30 | 6:30 | 1:00
-Total | | | 13:15
+Total | | | | 13:15
