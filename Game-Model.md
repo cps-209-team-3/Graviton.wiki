@@ -57,18 +57,13 @@ This represents an energy orb object in the game.
 * Color: An int representing which color the orb is.
 
 # Well
-This is an abstract class that represents a gravity well in the game.
-### Variables
-* Strength: How strong the gravity is from the well.
-
-# StableWell
 This represents a stable well in the game.
 ### Variables
+* IsStable: Whether or not the well is stable.
 * Orbs: How many orbs the well contains.
 * TicksLeft: How many ticks remaining until destabilization.
 
-# UnstableWell
-This represents a well that has destabilized. 
+
 
 
 
