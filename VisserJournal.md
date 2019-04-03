@@ -1,4 +1,6 @@
 ## Visser Time Log (Graviton)
+Total: 13:15
+
 Task Name | Description | Start | End | Time Spent
 --------- | ----------- | ----- | --- | ----------
 Design Meet | Division of labor, tasks for design phase | 3:05 | 4:55 | 1:50
@@ -12,4 +14,3 @@ Image design | Creating assets | 10:55 | 12:10 | 1:05
 Image design | Creating assets and screens | 1:15 | 3:30 | 2:15
 Image design | Creating assets and screens | 2:00 | 3:00 | 1:00
 Image design | Creating assets | 5:30 | 6:30 | 1:00
-Total | | | | 13:15
