@@ -1,5 +1,5 @@
 ## Visser Time Log (Graviton)
-Total: 13:15
+**Total: 13:15**
 
 Task Name | Description | Start | End | Time Spent
 --------- | ----------- | ----- | --- | ----------
