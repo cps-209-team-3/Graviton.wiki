@@ -25,8 +25,7 @@ Feature Name | Type | Developer | Status
 Well Destabilization | Required | Lane | Not Started
 Cheat Mode | Required | Lane | Not Started
 Difficulty Levels | Required | Ross | Not Started
-Gravity Physics | Required | Ross | Not Started
-Camera | Required | Labadorf | Not Started
+Camera | Required | Ross | Not Started
 HUD | Required | Labadorf | Not Started
 Sound Effects | Required | Visser | Not Started
 Help screen | Required | Visser | Not Started
