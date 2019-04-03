@@ -4,11 +4,6 @@ A saved game file will be in the format following the example file.
 ```JSON
 {
      "version":"0.0.1",
-     "highscores":{
-            "stanime6":[12312],
-            "dr. mcgee":[4000, 65],
-            "dr. schaub":[2,3,1,4,2,3,2]
-     },
      "username":"eross",
      "ticks":209,
      "humanplayer":{
