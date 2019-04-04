@@ -10,7 +10,7 @@ A saved game file will be in the format following the example file.
          "xcoord":123.45,
          "ycoord":2345.6,
          "points":3141,
-         "orbs":[
+         "orblist":[
              3,
              1,
              4
