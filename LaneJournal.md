@@ -7,4 +7,5 @@ Meeting | worked on road map, specification | 17:00 | 18:45 | 1 hr 45 min
 Meeting | finished up road map | 17:00 | 18:00 | 1 hr
 Work Period | more design work | 14:00 | 14:50 | 50 min
 Work Period | started Alpha level | 14:00 | 14:50 | 50 min
-Total Time | ----------- | ----- | ----- | 6 hr, 55 min
+Pause Screen | Updated specification and worked on pause screen | 16:00 | 17:00 | 1 hr
+Total Time | ----------- | ----- | ----- | 7 hr, 55 min
