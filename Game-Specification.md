@@ -14,7 +14,13 @@ Specifications for Graviton game
 ![well purple](https://github.com/cps-209-team-3/Graviton/blob/master/GravitonClient/Assets/Images/WellPurple.png)
 * Black Holes - occur when a gravity well destabilizes. Deadly to the player and AI; destroy nearby energy orbs and disappear after a while. Have stronger gravitational attraction than wells.           
 ![black hole](https://github.com/cps-209-team-3/Graviton/blob/master/GravitonClient/Assets/Images/destabilized1.png)
-* Energy Orbs - six colors (red, orange, yellow, green, blue, purple). spawn randomly at more frequent intervals than gravity wells
+* Energy Orbs - six colors (red, orange, yellow, green, blue, purple). spawn randomly at more frequent intervals than gravity wells          
+![orb red](https://github.com/cps-209-team-3/Graviton/blob/master/GravitonClient/Assets/Images/OrbRed.png)
+![orb orange](https://github.com/cps-209-team-3/Graviton/blob/master/GravitonClient/Assets/Images/OrbOrange.png)
+![orb yellow](https://github.com/cps-209-team-3/Graviton/blob/master/GravitonClient/Assets/Images/OrbYellow.png)
+![orb green](https://github.com/cps-209-team-3/Graviton/blob/master/GravitonClient/Assets/Images/OrbGreen.png)
+![orb blue](https://github.com/cps-209-team-3/Graviton/blob/master/GravitonClient/Assets/Images/OrbBlue.png)
+![orb purple](https://github.com/cps-209-team-3/Graviton/blob/master/GravitonClient/Assets/Images/OrbPurple.png)
 * Powerups - 3 varieties (neutralize, destabilize, ghost). Mechanics explained in Powerup Effects section.
 ## Sound and Music
 * [Sound Effects](https://github.com/cps-209-team-3/Graviton/tree/master/GravitonClient/Assets/Sound/SFX)
