@@ -48,7 +48,7 @@ A saved game file will be in the format following the example file.
              "strength":3.5,
              "xcoord":135.7,
              "ycoord":246.8,
-             "tickstilldisapperance":2345
+             "ticksleft":2345
           }  
       ],      
       "orbs":[
