@@ -1,5 +1,9 @@
 Game objects will be serialized as JSON.
 
+* [Json Serializer class](https://github.com/cps-209-team-3/Graviton/blob/master/GravitonClient/model/JsonUtils.cs)
+* [Game load and save class](https://github.com/cps-209-team-3/Graviton/blob/master/GravitonClient/model/GameLoader.cs)
+* [serialize tests](https://github.com/cps-209-team-3/Graviton/blob/master/GravitonClient/tests/SerializeTests.cs)
+* [serialize tests](https://github.com/cps-209-team-3/Graviton/blob/master/GravitonClient/tests/JsonTests)
 A saved game file will be in the format following the example file.
 ```JSON
 {
