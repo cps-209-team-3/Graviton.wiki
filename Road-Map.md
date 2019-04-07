@@ -6,9 +6,9 @@ Feature Name | Type | Developer | Status
 Title Screen | Required | Visser | In Progress
 Game Screen | Required | Visser | Not Started
 High Scores + Page | Required | Visser | In Progress
-Spawning (orbs/wells) | Required | Ross | Not Started
-Basic movement | Required | Ross | Not Started
-Gravity Well interaction | Required | Ross | Not Started
+Spawning (orbs/wells) | Required | Ross | Finished
+Basic movement | Required | Ross | Finished
+Gravity Well interaction | Required | Ross | Finished
 Pick up orbs | Required | Lane | Not Started
 Pause Screen | Required | Lane | Not Started
 Game Timer | Required | Lane | Not Started
