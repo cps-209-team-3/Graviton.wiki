@@ -10,4 +10,5 @@ Work Period | started Alpha level | 14:00 | 14:50 | 50 min
 Pause Screen | Updated specification and worked on pause screen | 16:00 | 17:00 | 1 hr
 Work Period | pause screen | 14:00 | 15:00 | 1 hr
 Pause Screen | working on view and pause screen | 17:00 | 18:00 | 1 hr
-Total Time | ----------- | ----- | ----- | 9 hr, 55 min
+Working | miscellaneous work | 15:00 | 16:00 | 1 hr
+Total Time | ----------- | ----- | ----- | 10 hr, 55 min
