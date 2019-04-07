@@ -1,6 +1,6 @@
 ## Ross Time Log (Graviton)
 
-#### Total Time Spent: 28:25
+#### Total Time Spent: 31:35
 
 Date | Description | Time Spent
 --------- | ----------- | -----
@@ -27,4 +27,6 @@ Date | Description | Time Spent
 4/3 | Worked with the group on alpha | 1:00
 4/3 | Worked on the Camera and gravity | 1:40
 4/3 | Worked on AI | 1:20
+4/6 | Worked with the group on alpha | 1:00
+4/7 | Worked on alpha, trying to fix bugs and adding comments above methods | 2:10
 
