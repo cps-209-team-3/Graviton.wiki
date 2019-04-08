@@ -12,5 +12,5 @@ Work Period | pause screen | 14:00 | 15:00 | 1 hr
 Pause Screen | working on view and pause screen | 17:00 | 18:00 | 1 hr
 Working | miscellaneous work | 15:00 | 16:00 | 1 hr
 Working | random details | 20:50 | 21:30 | 40 min
-Working | PauseWindow view | 8:55 | 9: 15 | 20 min
-Total Time | ----------- | ----- | ----- | 11 hr, 55 min
+Working | PauseWindow view | 8:55 | 9:20 | 25 min
+Total Time | ----------- | ----- | ----- | 12 hr
