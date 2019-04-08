@@ -1,5 +1,5 @@
 ## Visser Time Log (Graviton)
-**Total: 14:55**
+**Total: 22:40**
 
 Task Name | Description | Start | End | Time Spent
 --------- | ----------- | ----- | --- | ----------
@@ -17,3 +17,7 @@ Image design | Creating assets | 5:30 | 6:30 | 1:00
 High score | modifying model and unit tests | 11:58 | 12:48 | 0:50
 Image design | Creating assets | 2:30 | 3:00 | 0:30
 Image design | Creating assets | 7:30 | 8:00 | 0:30
+Bug fixing | In-class troubleshooting | 2:30 | 3:00 | 0:30
+Screen design | Title and High scores work | 11:00 | 1:30 | 2:30
+High scores design | model and screen work | 1:30 | 4:30 | 3:00
+High scores design | model and screen work | 7:00 | 8:45 | 1:45
