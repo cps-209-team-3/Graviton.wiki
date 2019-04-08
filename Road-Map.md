@@ -3,9 +3,9 @@ Date Due: 4/08
 
 Feature Name | Type | Developer | Status
 ------------ | ---- | --------- | ------
-Title Screen | Required | Visser | In Progress
+Title Screen | Required | Visser | Finished
 Game Screen | Required | Visser | Not Started
-High Scores + Page | Required | Visser | In Progress
+High Scores + Page | Required | Visser | Finished
 Spawning (orbs/wells) | Required | Ross | Finished
 Basic movement | Required | Ross | Finished
 Gravity Well interaction | Required | Ross | Finished
