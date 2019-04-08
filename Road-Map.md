@@ -12,9 +12,9 @@ Gravity Well interaction | Required | Ross | Finished
 Pick up orbs | Required | Lane | Finished
 Pause Screen | Required | Lane | Finished
 Game Timer | Required | Lane | Finished
-Serialization | Required | Labadorf | Not Started
-Save | Required | Labadorf | Not Started
-Load | Required | Labadorf | Not Started
+Serialization | Required | Labadorf | Finished
+Save | Required | Labadorf | Started
+Load | Required | Labadorf | Started
 
 
 # BETA
