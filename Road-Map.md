@@ -13,8 +13,8 @@ Pick up orbs | Required | Lane | Finished
 Pause Screen | Required | Lane | Finished
 Game Timer | Required | Lane | Finished
 Serialization | Required | Labadorf | Finished
-Save | Required | Labadorf | Started
-Load | Required | Labadorf | Started
+Save | Required | Labadorf | Finished
+Load | Required | Labadorf | Finished
 
 
 # BETA
