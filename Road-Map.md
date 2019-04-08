@@ -30,7 +30,7 @@ HUD | Required | Labadorf | Not Started
 Sound Effects | Required | Visser | Not Started
 Help screen | Required | Visser | Not Started
 About Screen | Required | Visser | Not Started
-Basic AI | Not Required | Ross | Not Started
+Basic AI | Not Required | Lane | Not Started
 
 
 # RELEASE CANDIDATE
