@@ -9,9 +9,9 @@ High Scores + Page | Required | Visser | Finished
 Spawning (orbs/wells) | Required | Ross | Finished
 Basic movement | Required | Ross | Finished
 Gravity Well interaction | Required | Ross | Finished
-Pick up orbs | Required | Lane | In Progress
-Pause Screen | Required | Lane | In Progress
-Game Timer | Required | Lane | In Progress
+Pick up orbs | Required | Lane | Finished
+Pause Screen | Required | Lane | Finished
+Game Timer | Required | Lane | Finished
 Serialization | Required | Labadorf | Not Started
 Save | Required | Labadorf | Not Started
 Load | Required | Labadorf | Not Started
