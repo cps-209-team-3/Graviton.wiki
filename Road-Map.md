@@ -9,8 +9,8 @@ High Scores + Page | Required | Visser | Finished
 Spawning (orbs/wells) | Required | Ross | Finished
 Basic movement | Required | Ross | Finished
 Gravity Well interaction | Required | Ross | Finished
-Pick up orbs | Required | Ross, Lane | In Progress
-Pause Screen | Required | Lane | In Progress
+Pick up orbs | Required | Ross, Lane | In Progress (for Beta)
+Pause Screen | Required | Lane | In Progress (for Beta)
 Game Timer | Required | Lane, Ross | Finished
 Serialization | Required | Labadorf | Finished
 Save | Required | Labadorf | Finished
