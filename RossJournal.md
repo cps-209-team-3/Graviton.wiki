@@ -1,6 +1,6 @@
 ## Ross Time Log (Graviton)
 
-#### Total Time Spent: 35:25
+#### Total Time Spent: 36:25
 
 Date | Description | Time Spent
 --------- | ----------- | -----
@@ -31,4 +31,5 @@ Date | Description | Time Spent
 4/7 | Worked on alpha, trying to fix bugs and adding comments above methods | 2:10
 4/8 | Worked on alpha, trying to get the ship to display and other changes | 2:20
 4/8 | Made lots of little tweaks on alpha | 1:30
+4/9 | Worked on modifying gravity and floatie | 1:00
 
