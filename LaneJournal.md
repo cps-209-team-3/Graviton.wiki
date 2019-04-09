@@ -15,4 +15,5 @@ Working | random details | 20:50 | 21:30 | 40 min
 Working | PauseWindow view | 8:55 | 9:20 | 25 min
 Work Period | finishing alpha version | 14:00 | 15:00 | 1 hr
 Work Period | starting beta level | 14:00 | 15:00 | 1 hr
-Total Time | ----------- | ----- | ----- | 14 hr
+Working | starting AI and difficulty levels | 20:00 | 21:00 | 1 hr
+Total Time | ----------- | ----- | ----- | 15 hr
