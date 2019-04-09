@@ -1,5 +1,5 @@
 ## Visser Time Log (Graviton)
-**Total: 22:50**
+**Total: 24:40**
 
 Task Name | Description | Start | End | Time Spent
 --------- | ----------- | ----- | --- | ----------
@@ -21,3 +21,5 @@ Bug fixing | In-class troubleshooting | 2:30 | 3:00 | 0:30
 Screen design | Title and High scores work | 11:00 | 1:30 | 2:30
 High scores design | model and screen work | 1:30 | 4:30 | 3:00
 High scores design | model and screen work | 7:00 | 8:45 | 1:45
+In-class work | game screen and debugging | 2:00 | 2:50 | 0:50
+Preparing Alpha | debugging and preparation | 7:30 | 8:30 | 1:00
