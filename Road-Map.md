@@ -9,8 +9,8 @@ High Scores + Page | Required | Visser | Finished
 Spawning (orbs/wells) | Required | Ross | Finished
 Basic movement | Required | Ross | Finished
 Gravity Well interaction | Required | Ross | Finished
-Pick up orbs | Required | Ross | Finished
-Pause Screen | Required | Lane | Finished
+Pick up orbs | Required | Ross, Lane | In Progress
+Pause Screen | Required | Lane | In Progress
 Game Timer | Required | Lane, Ross | Finished
 Serialization | Required | Labadorf | Finished
 Save | Required | Labadorf | Finished
@@ -22,9 +22,9 @@ Date Due: 4/15
 
 Feature Name | Type | Developer | Status
 ------------ | ---- | --------- | ------
-Well Destabilization | Required | Lane | Not Started
+Well Destabilization | Required | Ross, Lane | Not Started
 Cheat Mode | Required | Lane | Not Started
-Difficulty Levels | Required | Ross | Not Started
+Difficulty Levels | Required | Lane | Not Started
 Camera | Required | Ross | Finished
 HUD | Required | Labadorf | Not Started
 Sound Effects | Required | Visser | Not Started
