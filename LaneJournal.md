@@ -14,4 +14,5 @@ Working | miscellaneous work | 15:00 | 16:00 | 1 hr
 Working | random details | 20:50 | 21:30 | 40 min
 Working | PauseWindow view | 8:55 | 9:20 | 25 min
 Work Period | finishing alpha version | 14:00 | 15:00 | 1 hr
-Total Time | ----------- | ----- | ----- | 13 hr
+Work Period | starting beta level | 14:00 | 15:00 | 1 hr
+Total Time | ----------- | ----- | ----- | 14 hr
