@@ -14,7 +14,6 @@ Pause Screen | Required | Lane | In Progress (for Beta)
 Game Timer | Required | Lane, Ross | Finished
 Serialization | Required | Labadorf | Finished
 Save | Required | Labadorf | Finished
-Load | Required | Labadorf | Finished
 
 
 # BETA
@@ -31,6 +30,7 @@ Sound Effects | Required | Visser | Not Started
 Help screen | Required | Visser | Not Started
 About Screen | Required | Visser | Not Started
 Basic AI | Not Required | Lane | Not Started
+Load | Required | Labadorf | Finished
 
 
 # RELEASE CANDIDATE
