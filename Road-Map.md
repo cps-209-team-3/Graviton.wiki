@@ -44,6 +44,7 @@ Easter Eggs | Not Required | Visser | Not Started
 Improved AI | Not Required | Ross | Not Started
 Multiple Rounds | Not Required | Lane | Not Started
 Save/Load Multiple Games | Not Required | Labadorf | Not Started
+Networked Multiplayer | Not Required | Labadorf | Not Started
 
 
 ## Key Responsibilities
