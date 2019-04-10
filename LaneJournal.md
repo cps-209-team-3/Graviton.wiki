@@ -17,4 +17,5 @@ Work Period | finishing alpha version | 14:00 | 15:00 | 1 hr
 Work Period | starting beta level | 14:00 | 15:00 | 1 hr
 Working | starting AI | 20:00 | 21:30 | 1 hr 30 min
 Working | more AI work | 13:00 | 14:00 | 1 hr
-Total Time | ----------- | ----- | ----- | 16 hr 30 min
+Working | refining AI code, starting difficulty level | 15:00 | 15:30 | 30 minutes
+Total Time | ----------- | ----- | ----- | 17 hr
