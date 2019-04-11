@@ -20,5 +20,5 @@ Working | more AI work | 13:00 | 14:00 | 1 hr
 Working | refining AI code, starting difficulty level | 15:00 | 15:30 | 30 minutes
 Working | fixing AI bugs | 16:00 | 16:10 | 10 minutes
 Working | small AI changes | 14:30 | 14:50 | 20 minutes
-Working | Difficulty and more AI changes | 16:00 | 17:00 | 1 hr
-Total Time | ----------- | ----- | ----- | 17 hr 30 minutes
+Working | Difficulty and more AI changes | 17:00 | 17:30 | 30 min
+Total Time | ----------- | ----- | ----- | 18 hr
