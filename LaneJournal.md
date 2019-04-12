@@ -23,4 +23,5 @@ Working | small AI changes | 14:30 | 14:50 | 20 minutes
 Working | Difficulty and more AI changes | 17:00 | 17:30 | 30 min
 Working | Difficulty | 10:00 | 10:50 | 50 min
 Work Period | finishing up difficulty, miscellaneous other | 14:00 | 15:00 | 1 hr
-Total Time | ----------- | ----- | ----- | 19 hr 50 min
+Working | AI testing | 19:00 | 19:30 | 30 minutes
+Total Time | ----------- | ----- | ----- | 20 hr 20 min
