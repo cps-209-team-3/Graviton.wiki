@@ -28,7 +28,7 @@ Camera | Required | Ross | Finished
 HUD | Required | Labadorf | Not Started
 Sound Effects | Required | Visser | Not Started
 Help screen | Required | Visser | Finished
-About Screen | Required | Visser | In Progress
+About Screen | Required | Visser | Finished
 Basic AI | Not Required | Lane | Not Started
 Load | Required | Labadorf | In Progress
 
