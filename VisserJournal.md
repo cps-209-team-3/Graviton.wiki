@@ -25,3 +25,6 @@ In-class work | game screen and debugging | 2:00 | 2:50 | 0:50 | 23:40
 Preparing Alpha | debugging and preparation | 7:30 | 8:30 | 1:00 | 24:40
 Alpha review | in class review and work | 2:30 | 3:00 | 0:30 | 25:10
 Help screen | design and coding | 3:30 | 5:00 | 1:30 | 26:40
+Play screens | reworking the structure | 4:15 | 5:00 | 0:45 | 27:25
+About screen | design and coding | 7:00 | 7:30 | 0:30 | 27:55
+Difficulty options | adding dropdown box | 9:50 | 10:20 | 0:30 | 28:25
