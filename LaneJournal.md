@@ -24,5 +24,5 @@ Working | Difficulty and more AI changes | 17:00 | 17:30 | 30 min
 Working | Difficulty | 10:00 | 10:50 | 50 min
 Work Period | finishing up difficulty, miscellaneous other | 14:00 | 15:00 | 1 hr
 Working | AI testing | 19:00 | 19:30 | 30 minutes
-Working | game over button, scoring improvements | 16:15 | 17:00 | 45 min
-Total Time | ----------- | ----- | ----- | 21 hr 5 min
+Working | game over button, scoring improvements | 16:15 | 17:05 | 50 min
+Total Time | ----------- | ----- | ----- | 21 hr 10 min
