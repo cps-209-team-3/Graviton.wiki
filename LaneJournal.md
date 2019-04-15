@@ -28,4 +28,5 @@ Working | game over button, scoring improvements | 16:15 | 17:05 | 50 min
 Working | scoring, AI improvement | 17:30 | 18:30 | 1 hr
 Working | AI bug fixes | 20:00 | 20:30 | 30 min
 Word period | miscellaneous, powerups | 14:00 | 15:00 | 1 hr
-Total Time | ----------- | ----- | ----- | 23 hr 40 min
+Working | powerups etc. | 20:00 | 21:00 | 1 hr
+Total Time | ----------- | ----- | ----- | 24 hr 40 min
