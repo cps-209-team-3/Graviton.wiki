@@ -26,7 +26,7 @@ Cheat Mode | Required | Lane | Not Started
 Difficulty Levels | Required | Lane | Not Started
 Camera | Required | Ross | Finished
 HUD | Required | Labadorf | Not Started
-Sound Effects | Required | Visser | Not Started
+Sound Effects | Required | Visser | Finished
 Help screen | Required | Visser | Finished
 About Screen | Required | Visser | Finished
 Basic AI | Not Required | Lane | Not Started
