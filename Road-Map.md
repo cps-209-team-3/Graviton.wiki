@@ -21,9 +21,9 @@ Date Due: 4/15
 
 Feature Name | Type | Developer | Status
 ------------ | ---- | --------- | ------
-Well Destabilization | Required | Ross, Lane | Not Started
-Cheat Mode | Required | Lane | Not Started
-Difficulty Levels | Required | Lane | Not Started
+Well Destabilization | Required | Ross, Lane | Finished
+Cheat Mode | Required | Lane | Finished
+Difficulty Levels | Required | Lane | Finished
 Camera | Required | Ross | Finished
 HUD | Required | Labadorf | Not Started
 Sound Effects | Required | Visser | Finished
@@ -41,7 +41,7 @@ Feature Name | Type | Developer | Status
 Powerups | Not Required | Lane | Not Started
 Animation | Not Required | Visser | Not Started
 Easter Eggs | Not Required | Visser | Not Started
-Improved AI | Not Required | Ross | Not Started
+Improved AI | Not Required | Lane | Not Started
 Multiple Rounds | Not Required | Lane | Not Started
 Save/Load Multiple Games | Not Required | Labadorf | Not Started
 Networked Multiplayer | Not Required | Labadorf | Not Started
