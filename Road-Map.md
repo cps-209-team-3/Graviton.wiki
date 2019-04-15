@@ -9,8 +9,8 @@ High Scores + Page | Required | Visser | Finished
 Spawning (orbs/wells) | Required | Ross | Finished
 Basic movement | Required | Ross | Finished
 Gravity Well interaction | Required | Ross | Finished
-Pick up orbs | Required | Ross, Lane | In Progress (for Beta)
-Pause Screen | Required | Lane | In Progress (for Beta)
+Pick up orbs | Required | Ross, Lane | Finished
+Pause Screen | Required | Lane | Finished
 Game Timer | Required | Lane, Ross | Finished
 Serialization | Required | Labadorf | Finished
 Save | Required | Labadorf | Finished
@@ -29,8 +29,8 @@ HUD | Required | Labadorf | Not Started
 Sound Effects | Required | Visser | Finished
 Help screen | Required | Visser | Finished
 About Screen | Required | Visser | Finished
-Basic AI | Not Required | Lane | Not Started
-Load | Required | Labadorf | In Progress
+Basic AI | Not Required | Lane | Finished
+Load | Required | Labadorf | Finished
 
 
 # RELEASE CANDIDATE
@@ -41,7 +41,7 @@ Feature Name | Type | Developer | Status
 Powerups | Not Required | Lane | Not Started
 Animation | Not Required | Visser | Not Started
 Easter Eggs | Not Required | Visser | Not Started
-Improved AI | Not Required | Lane | Not Started
+Improved AI | Not Required | Lane | In Progress
 Multiple Rounds | Not Required | Lane | Not Started
 Save/Load Multiple Games | Not Required | Labadorf | Not Started
 Networked Multiplayer | Not Required | Labadorf | Not Started
