@@ -30,4 +30,5 @@ Working | AI bug fixes | 20:00 | 20:30 | 30 min
 Word period | miscellaneous, powerups | 14:00 | 15:00 | 1 hr
 Working | powerups etc. | 20:00 | 21:00 | 1 hr
 Working | powerups, well destab. improvements | 11:50 | 12:50 | 1 hr
-Total Time | ----------- | ----- | ----- | 25 hr 40 min
+Work Period | miscellaneous | 14:00 | 15:00 | 1 hr
+Total Time | ----------- | ----- | ----- | 26 hr 40 min
