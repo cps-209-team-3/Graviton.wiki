@@ -29,4 +29,5 @@ Working | scoring, AI improvement | 17:30 | 18:30 | 1 hr
 Working | AI bug fixes | 20:00 | 20:30 | 30 min
 Word period | miscellaneous, powerups | 14:00 | 15:00 | 1 hr
 Working | powerups etc. | 20:00 | 21:00 | 1 hr
-Total Time | ----------- | ----- | ----- | 24 hr 40 min
+Working | powerups, well destab. improvements | 11:50 | 12:50 | 1 hr
+Total Time | ----------- | ----- | ----- | 25 hr 40 min
