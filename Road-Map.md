@@ -38,7 +38,7 @@ Date Due: 4/22
 
 Feature Name | Type | Developer | Status
 ------------ | ---- | --------- | ------
-Powerups | Not Required | Lane | Not Started
+Powerups | Not Required | Lane | In Progress
 Animation | Not Required | Visser | Not Started
 Easter Eggs | Not Required | Visser | Not Started
 Improved AI | Not Required | Lane | In Progress
