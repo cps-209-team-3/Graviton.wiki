@@ -41,6 +41,7 @@ Feature Name | Type | Developer | Status
 Powerups | Not Required | Lane | In Progress
 Animation | Not Required | Visser | Not Started
 Easter Eggs | Not Required | Visser | Not Started
+Parallax Background | Not Required | Ross | In Progress
 Improved AI | Not Required | Lane | In Progress
 Multiple Rounds | Not Required | Lane | Not Started
 Save/Load Multiple Games | Not Required | Labadorf | Not Started
