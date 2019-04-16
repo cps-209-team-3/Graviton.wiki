@@ -25,7 +25,7 @@ Well Destabilization | Required | Ross, Lane | Finished
 Cheat Mode | Required | Lane | Finished
 Difficulty Levels | Required | Lane | Finished
 Camera | Required | Ross | Finished
-HUD | Required | Labadorf | Not Started
+HUD | Required | Labadorf | In Progress (for release)
 Sound Effects | Required | Visser | Finished
 Help screen | Required | Visser | Finished
 About Screen | Required | Visser | Finished
