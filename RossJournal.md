@@ -1,6 +1,6 @@
 ## Ross Time Log (Graviton)
 
-#### Total Time Spent: 41:55
+#### Total Time Spent: 44:15
 
 Date | Description | Time Spent
 --------- | ----------- | -----
@@ -36,4 +36,5 @@ Date | Description | Time Spent
 4/10 | Worked on trying to get gitignore to work | 2:00
 4/10 | Worked on fixing bugs with well interaction | 0:30
 4/14 | Searched for and fixed the source of a bug with AI | 2:30
+4/16 | Worked on parallax background | 2:20
 
