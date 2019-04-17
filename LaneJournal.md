@@ -32,4 +32,5 @@ Working | powerups etc. | 20:00 | 21:00 | 1 hr
 Working | powerups, well destab. improvements | 11:50 | 12:50 | 1 hr
 Work Period | miscellaneous | 14:00 | 15:00 | 1 hr
 Working | miscellaneous | 9:00 | 9:50 | 50 min
-Total Time | ----------- | ----- | ----- | 27 hr 30 min
+Work Period | hud timer, etc. | 14:00 | 15:00 | 1 hr
+Total Time | ----------- | ----- | ----- | 28 hr 30 min
