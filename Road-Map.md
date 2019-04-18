@@ -43,7 +43,8 @@ Animation | Not Required | Visser | Not Started
 Easter Eggs | Not Required | Visser | Not Started
 Parallax Background | Not Required | Ross | In Progress
 Improved AI | Not Required | Lane | In Progress
-Multiple Rounds | Not Required | Lane | Not Started
+Multiple Rounds | Not Required | Lane | In Progress
+Destabilized Well Shockwaves | Not Required | Lane | In Progress
 Save/Load Multiple Games | Not Required | Labadorf | Not Started
 Networked Multiplayer | Not Required | Labadorf | Not Started
 
