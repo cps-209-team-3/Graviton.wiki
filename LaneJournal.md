@@ -33,5 +33,5 @@ Working | powerups, well destab. improvements | 11:50 | 12:50 | 1 hr
 Work Period | miscellaneous | 14:00 | 15:00 | 1 hr
 Working | miscellaneous | 9:00 | 9:50 | 50 min
 Work Period | hud timer, etc. | 14:00 | 15:00 | 1 hr
-Working | AI improvements, multiple rounds | 20:30 | 21:30 | 1 hr
-Total Time | ----------- | ----- | ----- | 29 hr 30 min
+Working | AI improvements, multiple rounds | 20:30 | 21:45 | 1 hr 15 min
+Total Time | ----------- | ----- | ----- | 29 hr 45 min
