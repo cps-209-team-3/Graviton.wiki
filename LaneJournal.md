@@ -37,4 +37,5 @@ Working | AI improvements, multiple rounds | 20:30 | 21:45 | 1 hr 15 min
 Working | Shockwave improvements etc. | 9:00 | 10:00 | 1 hr
 Work Period | miscellaneous improvements | 14:00 | 15:00 | 1 hr
 Working | ghost powerup improvements, testing, etc. | 16:00 | 17:00 | 1 hr
-Total Time | ----------- | ----- | ----- | 32 hr 45 min
+Working | changing interface from windows to pages | 18:00 | 19:00 | 1 hr
+Total Time | ----------- | ----- | ----- | 33 hr 45 min
