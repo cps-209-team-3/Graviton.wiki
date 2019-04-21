@@ -39,5 +39,5 @@ Work Period | miscellaneous improvements | 14:00 | 15:00 | 1 hr
 Working | ghost powerup improvements, testing, etc. | 16:00 | 17:00 | 1 hr
 Working | changing interface from windows to pages | 18:00 | 20:00 | 2 hr
 Working | finishing interface changes | 20:40 | 21:55 | 1 hr 15 min
-Working | pause changes | 14:30 | 15:30 | 1 hr
-Total Time | ----------- | ----- | ----- | 37 hr
+Working | pause changes | 14:30 | 16:00 | 1 hr 30 min
+Total Time | ----------- | ----- | ----- | 37 hr 30 min
