@@ -38,4 +38,5 @@ Working | Shockwave improvements etc. | 9:00 | 10:00 | 1 hr
 Work Period | miscellaneous improvements | 14:00 | 15:00 | 1 hr
 Working | ghost powerup improvements, testing, etc. | 16:00 | 17:00 | 1 hr
 Working | changing interface from windows to pages | 18:00 | 20:00 | 2 hr
-Total Time | ----------- | ----- | ----- | 34 hr 45 min
+Working | finishing interface changes | 20:40 | 21:40 | 1 hr
+Total Time | ----------- | ----- | ----- | 35 hr 45 min
