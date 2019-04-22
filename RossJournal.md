@@ -1,6 +1,6 @@
 ## Ross Time Log (Graviton)
 
-#### Total Time Spent: 47:35
+#### Total Time Spent: 49:25
 
 Date | Description | Time Spent
 --------- | ----------- | -----
@@ -40,3 +40,4 @@ Date | Description | Time Spent
 4/17 | Worked on parallax and gravity modification | 1:20
 4/17 | Worked on parallax and debugging | 1:15
 4/22 | Debugging various problems | 0:45
+4/22 | Worked on debugging and getting filenames to work | 1:50
