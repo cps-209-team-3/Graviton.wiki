@@ -38,13 +38,13 @@ Date Due: 4/22
 
 Feature Name | Type | Developer | Status
 ------------ | ---- | --------- | ------
-Powerups | Not Required | Lane | In Progress
+Powerups | Not Required | Lane | Finished
 Animation | Not Required | Visser | Not Started
 Easter Eggs | Not Required | Visser | Not Started
 Parallax Background | Not Required | Ross | In Progress
-Improved AI | Not Required | Lane | In Progress
+Improved AI | Not Required | Lane | Finished
 Multiple Rounds | Not Required | Lane | In Progress
-Destabilized Well Shockwaves | Not Required | Lane | In Progress
+Destabilized Well Shockwaves | Not Required | Lane | Finished
 Save/Load Multiple Games | Not Required | Labadorf | Not Started
 Networked Multiplayer | Not Required | Labadorf | Not Started
 
