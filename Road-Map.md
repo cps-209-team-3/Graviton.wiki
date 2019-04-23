@@ -25,7 +25,7 @@ Well Destabilization | Required | Ross, Lane | Finished
 Cheat Mode | Required | Lane | Finished
 Difficulty Levels | Required | Lane | Finished
 Camera | Required | Ross | Finished
-HUD | Required | Labadorf | In Progress (for release)
+HUD | Required | Labadorf | Finished
 Sound Effects | Required | Visser | Finished
 Help screen | Required | Visser | Finished
 About Screen | Required | Visser | Finished
@@ -39,13 +39,11 @@ Date Due: 4/22
 Feature Name | Type | Developer | Status
 ------------ | ---- | --------- | ------
 Powerups | Not Required | Lane | Finished
-Animation | Not Required | Visser | Not Started
-Easter Eggs | Not Required | Visser | Not Started
+Animation | Not Required | Visser | Finished (polishing required)
 Parallax Background | Not Required | Ross | Finished
 Improved AI | Not Required | Lane | Finished
-Multiple Rounds | Not Required | Lane | In Progress
+Multiple Rounds | Not Required | Lane | Finished
 Destabilized Well Shockwaves | Not Required | Lane | Finished
-Save/Load Multiple Games | Not Required | Labadorf | Not Started
 Networked Multiplayer | Not Required | Labadorf | Finished
 
 
