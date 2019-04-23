@@ -41,7 +41,7 @@ Feature Name | Type | Developer | Status
 Powerups | Not Required | Lane | Finished
 Animation | Not Required | Visser | Not Started
 Easter Eggs | Not Required | Visser | Not Started
-Parallax Background | Not Required | Ross | In Progress
+Parallax Background | Not Required | Ross | Finished
 Improved AI | Not Required | Lane | Finished
 Multiple Rounds | Not Required | Lane | In Progress
 Destabilized Well Shockwaves | Not Required | Lane | Finished
