@@ -46,7 +46,7 @@ Improved AI | Not Required | Lane | Finished
 Multiple Rounds | Not Required | Lane | In Progress
 Destabilized Well Shockwaves | Not Required | Lane | Finished
 Save/Load Multiple Games | Not Required | Labadorf | Not Started
-Networked Multiplayer | Not Required | Labadorf | Not Started
+Networked Multiplayer | Not Required | Labadorf | Finished
 
 
 ## Key Responsibilities
