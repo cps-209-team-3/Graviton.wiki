@@ -41,5 +41,5 @@ Working | changing interface from windows to pages | 18:00 | 20:00 | 2 hr
 Working | finishing interface changes | 20:40 | 21:55 | 1 hr 15 min
 Working | pause changes | 14:30 | 16:30 | 2 hr
 Work period | view fixes | 14:00 | 15:00 | 1 hr
-Working | view fixes | 19:50 | 20:20 | 30 min
-Total Time | ----------- | ----- | ----- | 39 hr 30 min
+Working | view fixes | 19:50 | 20:30 | 40 min
+Total Time | ----------- | ----- | ----- | 39 hr 40 min
