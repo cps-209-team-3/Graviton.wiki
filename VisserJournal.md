@@ -30,3 +30,10 @@ About screen | design and coding | 7:00 | 7:30 | 0:30 | 27:55
 Difficulty options | adding dropdown box | 9:50 | 10:20 | 0:30 | 28:25
 Sound effects | testing code to play SFX | 6:20 | 6:40 | 0:20 | 28:45
 Sound effects | finalizing event handler system | 7:40 | 8:40 | 1:00 | 29:45
+Sound effects | changed from soundplayer to mediaplayer | --- | --- | 6:00 | 35:45
+Background | added and bug fixed parallax background rendering | --- | --- | 2:00 | 37:45
+Sound effects | bug fixing and added new SFX | --- | --- | 1:30 | 39:15
+Background bugs | bug fixing on aspect ratio | --- | --- | 0:30 | 39:45
+Animations | creating animation classes and system | --- | --- | 2:30 | 42:15
+Build testing | making sure standalone works | --- | --- | 1:00 | 43:15
+Bug fixing | squashing bugs | --- | --- | 1:30 | 44:45
