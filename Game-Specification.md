@@ -12,7 +12,7 @@ Specifications for Graviton game
 ![well green](https://github.com/cps-209-team-3/Graviton/blob/master/GravitonClient/Assets/Images/WellGreen.png)
 ![well blue](https://github.com/cps-209-team-3/Graviton/blob/master/GravitonClient/Assets/Images/WellBlue.png)
 ![well purple](https://github.com/cps-209-team-3/Graviton/blob/master/GravitonClient/Assets/Images/WellPurple.png)
-* Black Holes - occur when a gravity well destabilizes. Deadly to the player and AI; destroy nearby energy orbs and disappear after a while. Have stronger gravitational attraction than wells.           
+* Black Holes - occur when a gravity well destabilizes. Deadly to the player and AI; destroy nearby energy orbs with periodical shockwaves and disappear after a while. Have stronger gravitational attraction than wells.           
 ![black hole](https://github.com/cps-209-team-3/Graviton/blob/master/GravitonClient/Assets/Images/destabilized1.png)
 * Energy Orbs - six colors (red, orange, yellow, green, blue, purple). spawn randomly at more frequent intervals than gravity wells          
 ![orb red](https://github.com/cps-209-team-3/Graviton/blob/master/GravitonClient/Assets/Images/OrbRed.png)
@@ -34,10 +34,10 @@ Energy orbs will spawn in six colors (red, orange, yellow, green, blue, and purp
 ## Powerup Effects
 Powerups will spawn randomly from neutralized gravity wells.
 * Neutralize - instantly destroys a nearby black hole.
-* Destabilize - instantly destabilizes a well, moving the player to a safe distance. AI ships caught in the resulting black hole will reward points.
-* Ghost - Locks AI ships from depositing orbs in a particular gravity well.
+* Destabilize - instantly destabilizes a well, causing the player to become invincible for a few seconds. AI ships caught in the resulting black hole will reward points.
+* Ghost - Locks AI ships from depositing orbs in a particular gravity well. User gains brief invulnerability.
 ## Heads Up Display
-The HUD will be at the top and bottom of the screen. It will display the colors of currently carried orbs and any powerups the player is currently carrying at the bottom; the game timer and current score will be displayed at the top.
+The HUD will be at the top and right side of the screen. It will display the colors of currently carried orbs at the top left and any powerups the player is currently carrying at the right side; the game timer and current score will be displayed at the top right.
 ## Game Controls
 The player can move up, down, left, or right.  Gravity wells will have a certain amount of pull that increases player velocity when moving toward them and decreases velocity when moving away. The player can also consume 3 energy orbs (chosen randomly) for a short boost in speed, and a few powerups will be available, each with its own keypress.
 * Up - pressing W key
@@ -49,18 +49,20 @@ The player can move up, down, left, or right.  Gravity wells will have a certain
 * Destabilize powerup - pressing F key
 * Ghost powerup - pressing E key
 ## AI Behavior
-AI ships will seek the nearest energy orbs until they have collected 3, at which point they will attempt to deposit them at the nearest gravity well.  If their inventory falls below 3 orbs, they will pick up more; and if the well rejects all 3 orbs, the AI will try another well.
+AI ships will seek the nearest energy orbs until they have collected 3, at which point they will attempt to deposit them at the nearest gravity well.  If their inventory falls below 3 orbs, they will pick up more.  AI will automatically target the nearest well that is requesting a color they are carrying; if no wells are available, the AI will clear its inventory and pick up more orbs.  AI automatically use any powerups they have when the conditions for activating the powerup are met, and they use speed boost if their orb inventory becomes full.
 ## Scoring
 Points are obtained by depositing orbs, neutralizing wells, and destroying AI ships by using the Destabilize powerup on a well.
 * 10 points - depositing an orb
 * 100 points - neutralizing a gravity well
 * 200 points - destroying an enemy ship
-## Title Screen
-Player will enter a username; contains start game and load game buttons, as well as navigation options to the About, Help, and High Scores screens. Also contains cheat mode button.
+## Home Screen
+Options for single player, multiplayer, high scores, help, about, and exit.
+## Play Screen
+Player will enter a username; contains start game and load game buttons, difficulty selection, cheat toggle, and back options.
+## Network Play Screen
+Contains username prompt, join game, and back options.
 ## Game Screen
-Where the gameplay happens.
-## Pause Screen
-Reached by pressing Escape key while on the Game screen. Contains save, resume, and exit to menu options. 
+Where the gameplay happens. Screen goes black and resume, load, help, and exit buttons are displayed when paused.  Next round and exit buttons appear when time is up, and exit button appears when player is killed.
 ## About Screen
 Contains information on the programming team. Will also show the story. Includes a return to menu button.
 ## Help Screen
@@ -68,6 +70,6 @@ Contains details on game mechanics and controls. Includes a return to menu butto
 ## High Scores Screen
 Displays high scores in order. Includes a return to menu button.
 ## Cheat Mode
-When in cheat mode, the player's model will change, the player will be unaffected by the gravitational pull of wells and black holes, and black holes will not be able to kill the player.
+When in cheat mode, the player will be unaffected by the gravitational pull of wells and black holes and black holes will not be able to kill the player.
 ## Technical Description
 Graviton will be available for Windows machines.
