@@ -1,3 +1,6 @@
+### Title Screen
+![Main Menu](https://github.com/cps-209-team-3/Graviton/blob/master/Mainscreen.png)
+
 ### Game
 
 * [Project Proposal](Project-Proposal)
