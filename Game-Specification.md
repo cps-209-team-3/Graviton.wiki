@@ -3,7 +3,7 @@ Specifications for Graviton game
 ## Characters and Objects
 * The player - the player pilots a spaceship equipped with gravity-link propulsion drives. It can carry up to 5 energy orbs and one of each powerup.            
 ![ship](https://github.com/cps-209-team-3/Graviton/blob/master/GravitonClient/Assets/Images/Ship1.png)
-* AI ships - the AI ships are visually distinct from the player's ship. There will be 7 present in each game. Like the player, they can carry 5 energy orbs and can use powerups (random chance when passing over a gravity well).          
+* AI ships - the AI ships are visually distinct from the player's ship. There will be 10 present in each game. Like the player, they can carry 5 energy orbs and can use powerups. More details below.          
 ![ai ship](https://github.com/cps-209-team-3/Graviton/blob/master/GravitonClient/Assets/Images/AI.png)
 * Gravity wells - spawn randomly at intervals and have a timer that counts down to destabilization. Timer resets when an orb is deposited. Have gravitational attraction that will affect player and AI ships.           
 ![gravity well](https://github.com/cps-209-team-3/Graviton/blob/master/GravitonClient/Assets/Images/WellRed1.png)
