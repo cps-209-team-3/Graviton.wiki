@@ -19,7 +19,7 @@ A Game instance holds all the information for the game. It updates when prompted
 * Timer: A timer to represent the frame rate.
 * Username: A string showing the username of the user.
 * Viewcamera: A reference to a Camera object.
-* VerticalInput: An int representing which vertical keys are depressed. (i.e. 1 for 'w', -1 for 's', 0 for neither or both)
+* VerticalInput: An int representing which vertical keys are depressed. (i.e. 1 for 'w', -1 for 's', 0 for neither)
 * HorizontalInput: An int representing which horizontal keys are depressed.
 ### Methods
 * GameOver(): This is fired when the game ends.
@@ -112,23 +112,31 @@ This class represents a ship controlled by the computer.
 * YMove: The vertical direction the ship should move.
 
 ### Methods
-*
-*
-*
-*
+* AIMove(): This method moves the AI ship.
+* FindTargetDist(): This method sets TargetDist
+* IncrementScore(): Increments the score.
+* InitializeTargets(): This method initializes which orb/well the AIShip is targeting.
+* IsCloser(): This method returns a bool whether the ship is closer to its target.
+* SetMoveDir(): This method sets XMove and YMove.
+* SetTargetPos(): This method sets TargetX and TargetY.
+* TargetNearestOrb(): This method targets the nearest orb.
+* TargetNearestWell(): This method targets the nearest well.
+* UseDestabilize(): Causes the ship to use the destabilize powerup. 
+* UseGhost(): Causes the ship to use the ghost powerup. 
+* UseNeutralize(): Causes the ship to use the neutralize powerup. 
 
 # Powerup
 This class deals with all the logic to implement a powerup.
 ### Variables
-* 
-*
+* CurrentPowerups: A list of all the powerups in the object.
+* ParentGame: A reference to the parent game.
+* rand: A Random object.
+* CarryingDestabilize: A bool representing whether the object has a destabilize powerup.
+* CarryingNeutralize: A bool representing whether the object has a neutralize powerup.
+* CarryingGhost: A bool representing whether the object has a ghost powerup.
 
 ### Methods
-* 
-*
-
-
-
-
-
- 
+* AddNew(): Adds a (semi)random powerup to CurrentPowerups.
+* UseDestabilize(): Implements the logic for a destabilize powerup.
+* UseNeutralize(): Implements the logic for a neutralize powerup.
+* UseGhost(): Implements the logic for a ghost powerup.
