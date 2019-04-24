@@ -21,7 +21,11 @@ Specifications for Graviton game
 ![orb green](https://github.com/cps-209-team-3/Graviton/blob/master/GravitonClient/Assets/Images/OrbGreen.png)
 ![orb blue](https://github.com/cps-209-team-3/Graviton/blob/master/GravitonClient/Assets/Images/OrbBlue.png)
 ![orb purple](https://github.com/cps-209-team-3/Graviton/blob/master/GravitonClient/Assets/Images/OrbPurple.png)
-* Powerups - 3 varieties (neutralize, destabilize, ghost). Mechanics explained in Powerup Effects section.
+* Powerups - 3 varieties (neutralize, destabilize, ghost). Mechanics explained in Powerup Effects section.          
+![neutralize](https://github.com/cps-209-team-3/Graviton/blob/master/GravitonClient/Assets/Images/Neutralize.png)
+![Destabilize](https://github.com/cps-209-team-3/Graviton/blob/master/GravitonClient/Assets/Images/powerup.png)
+![ghost](https://github.com/cps-209-team-3/Graviton/blob/master/GravitonClient/Assets/Images/Ghosting.png)
+
 ## Sound and Music
 * [Sound Effects](https://github.com/cps-209-team-3/Graviton/tree/master/GravitonClient/Assets/Sound/SFX)
 * [Music](https://github.com/cps-209-team-3/Graviton/tree/master/GravitonClient/Assets/Sound/Music)
