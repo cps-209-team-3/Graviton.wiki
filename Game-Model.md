@@ -1,5 +1,5 @@
 
-![Class Diagram](https://github.com/cps-209-team-3/Graviton/blob/master/classdiagram.PNG) 
+![Class Diagram](https://github.com/cps-209-team-3/Graviton/blob/master/classdiagram4.PNG) 
 
 # Game 
 A Game instance holds all the information for the game. It updates when prompted by the View. It also loads and saves the game state.
