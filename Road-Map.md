@@ -39,7 +39,7 @@ Date Due: 4/22
 Feature Name | Type | Developer | Status
 ------------ | ---- | --------- | ------
 Powerups | Not Required | Lane | Finished
-Animation | Not Required | Visser | Finished (polishing required)
+Animation | Not Required | Visser | Finished
 Easter Eggs | Not Required | Visser | Dropped
 Parallax Background | Not Required | Ross | Finished
 Improved AI | Not Required | Lane | Finished
