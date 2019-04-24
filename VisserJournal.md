@@ -1,5 +1,5 @@
 ## Visser Time Log (Graviton)
-**Total: 44:45**
+**Total: 55:30**
 
 Task Name | Description | Start | End | Time Spent | Cumulative Time
 --------- | ----------- | ----- | --- | ---------- | ---------------
@@ -37,3 +37,7 @@ Background bugs | bug fixing on aspect ratio | --- | --- | 0:30 | 39:45
 Animations | creating animation classes and system | --- | --- | 2:30 | 42:15
 Build testing | making sure standalone works | --- | --- | 1:00 | 43:15
 Bug fixing | squashing bugs | --- | --- | 1:30 | 44:45
+Release prep | Comments and bugs and animations, oh my! | 2:00 | 6:00 | 4:00 | 48:45
+Release prep | Comments and bugs and animations, oh my! | 7:00 | 10:00 | 3:00 | 51:45
+Release prep | Comments and bugs and animations, oh my! | 12:45 | 4:15 | 3:30 | 55:15
+Bug fixing | squashing bugs | 12:15 | 12:30 | 0:15 | 55:30
