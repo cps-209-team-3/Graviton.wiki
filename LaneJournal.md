@@ -42,5 +42,6 @@ Working | finishing interface changes | 20:40 | 21:55 | 1 hr 15 min
 Working | pause changes | 14:30 | 16:30 | 2 hr
 Work period | view fixes | 14:00 | 15:00 | 1 hr
 Working | view fixes | 19:50 | 21:10 | 1 hr 20 min
-Work Period | debugging | 14:00 | 15:00 | 1 hr
-Total Time | ----------- | ----- | ----- | 41 hr 20 min
+Work Period | debugging, commenting | 14:00 | 15:00 | 1 hr
+Work Period | updating game specification, commenting | 14:00 | 15:00 | 1 hr
+Total Time | ----------- | ----- | ----- | 42 hr 20 min
