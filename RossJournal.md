@@ -1,6 +1,6 @@
 ## Ross Time Log (Graviton)
 
-#### Total Time Spent: 58:20
+#### Total Time Spent: 59:10
 
 Date | Description | Time Spent
 --------- | ----------- | -----
@@ -46,3 +46,4 @@ Date | Description | Time Spent
 4/23 | Worked on debugging especially with shockwaves | 2:35
 4/24 | Added comments | 2:50
 4/24 | Worked on updating the wiki | 0:30
+4/24 | Worked on comments some more | 0:50
