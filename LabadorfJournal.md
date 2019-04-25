@@ -1,5 +1,5 @@
 ## Labadorf Time Log (Graviton)
-#### Total time spent: 52:00
+#### Total time spent: 60:00
 
 Task Name | Description | Start | End | Time Spent
 --------- | ----------- | ----- | --- | ----------
@@ -15,3 +15,5 @@ HUD||11:00|3:00|4:00
 Networked Multiplayer| 11:00|7:30
 Networked Multiplayer| 11:00|7:30
 Networked Multiplayer| 11:00|3:00
+Bug Fixing| 11:00|3:00
+Bug Fixing| 11:00|3:00
