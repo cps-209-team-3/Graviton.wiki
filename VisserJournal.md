@@ -41,3 +41,5 @@ Release prep | Comments and bugs and animations, oh my! | 2:00 | 6:00 | 4:00 | 4
 Release prep | Comments and bugs and animations, oh my! | 7:00 | 10:00 | 3:00 | 51:45
 Release prep | Comments and bugs and animations, oh my! | 12:45 | 4:15 | 3:30 | 55:15
 Bug fixing | squashing bugs | 12:15 | 12:30 | 0:15 | 55:30
+Release prep | Comments and bugs and animations, oh my! | 2:30 | 3:00 | 0:30 | 56:00
+Release prep | Comments and bugs and animations, oh my! | 5:15 | 8:45 | 3:30 | 59:30
