@@ -44,4 +44,5 @@ Work period | view fixes | 14:00 | 15:00 | 1 hr
 Working | view fixes | 19:50 | 21:10 | 1 hr 20 min
 Work Period | debugging, commenting | 14:00 | 15:00 | 1 hr
 Work Period | updating game specification, commenting | 14:00 | 15:00 | 1 hr
+Working | commenting | 20:35 | 21:
 Total Time | ----------- | ----- | ----- | 42 hr 20 min
